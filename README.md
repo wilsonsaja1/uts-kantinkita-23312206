@@ -1,64 +1,49 @@
-Proyek KantinKita
+## Cara Menjalankan dan Menggunakan Repositori
 
-1.Tentang Proyek
+### 1. Persyaratan
 
-KantinKita adalah sebuah proyek pengembangan sistem informasi kantin yang bertujuan untuk mempermudah proses transaksi, pemesanan makanan, pengelolaan stok, serta pemantauan penjualan secara digital. 
-Proyek ini dirancang untuk membantu operasional kantin menjadi lebih efektif, terorganisir, dan mudah digunakan oleh seluruh pihak yang terlibat.
+- Memiliki akun GitHub.
+- Menginstal Git pada komputer.
+- Memiliki koneksi internet.
 
-2.Permasalahan yang Ingin Diselesaikan
+### 2. Clone Repository
 
-Beberapa permasalahan yang ingin diatasi melalui KantinKita antara lain:
+Jalankan perintah berikut pada terminal:
 
-a. Proses pencatatan transaksi masih berpotensi dilakukan secara manual.
+```bash
+git clone https://github.com/wilsonsaja1/uts-kantinkita-23312206.git
+```
 
-b. Mahasiswa kesulitan melakukan pemesanan makanan sebelum datang ke kantin.
+### 3. Masuk ke Folder Repository
 
-c. Mahasiswa tidak dapat mengetahui status pesanan secara langsung.
+```bash
+cd uts-kantinkita-23312206
+```
 
-d. Pemilik stan membutuhkan kemudahan dalam mengelola stok menu.
+### 4. Melihat Dokumentasi
 
-e. Pengelola kantin membutuhkan laporan penjualan yang lebih terstruktur.
+Dokumentasi proyek tersedia di dalam folder `docs`, meliputi:
 
-3.Ruang Lingkup Proyek
+- Visi produk.
+- Ruang lingkup proyek.
+- Profil pengguna.
+- Kebutuhan fungsional.
+- Kebutuhan nonfungsional.
+- User stories.
+- Acceptance criteria.
 
-Fitur utama yang direncanakan dalam pengembangan KantinKita:
+### 5. Memeriksa Status Git
 
-a. Manajemen Kasir: Kasir dapat masuk ke sistem, melihat menu, dan mencatat transaksi.
+```bash
+git status
+```
 
-b. Pemesanan Online: Mahasiswa dapat melakukan preorder dan menentukan waktu pengambilan.
+### 6. Mengirim Perubahan ke GitHub
 
-c. Status Pesanan: Mahasiswa dapat melihat perkembangan status pesanan.
+```bash
+git add .
+git commit -m "pesan commit"
+git push origin main
+```
 
-d. Manajemen Stok: Pemilik stan dapat menambahkan menu dan memperbarui stok.
-
-e. Laporan Penjualan: Pengelola dapat melihat laporan penjualan berdasarkan tanggal.
-
-4.Struktur Repository
-
-uts-kantinkita-23312206/
-
-│
-
-├── README.md
-
-│
-
-└── docs/
-
-    ├── visi-produk.md
-    
-    ├── ruang-lingkup.md
-    
-    ├── pengguna.md
-    
-    ├── kebutuhan-fungsional.md
-    
-    ├── kebutuhan-nonfungsional.md
-    
-    ├── user-stories.md
-    
-    └── acceptance-criteria.md
-
-5.Status Proyek
-
-Tahap awal pengembangan dan dokumentasi proyek KantinKita.
+Sesuaikan nama branch jika repository menggunakan branch selain `main`.
