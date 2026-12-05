@@ -1,44 +1,17 @@
-# Ruang Lingkup Produk KantinKita
+## 6. Fitur di Luar Lingkup
 
-## 1. Pendahuluan
+Beberapa fitur berikut tidak termasuk dalam pengembangan KantinKita pada rilis pertama.
 
-Dokumen ini menjelaskan ruang lingkup pengembangan sistem KantinKita, termasuk fitur utama, batasan sistem, dan fungsi yang akan disediakan.
+### A. Layanan Pengantaran ke Alamat Rumah
+Fitur pengantaran makanan ke alamat rumah tidak dikembangkan karena KantinKita difokuskan pada pemesanan dan pengambilan makanan secara langsung di lingkungan kantin.
 
-## 2. Ruang Lingkup Fitur
+### B. Integrasi Pembayaran Digital Otomatis
+Integrasi dengan layanan pembayaran digital eksternal belum menjadi bagian dari rilis pertama karena sistem difokuskan terlebih dahulu pada pencatatan transaksi dan metode pembayaran oleh kasir.
 
-### A. Fitur Pelanggan
-1. Melihat daftar makanan dan minuman.
-2. Melihat detail produk dan harga.
-3. Melakukan pemesanan makanan dan minuman.
-4. Melihat status pesanan.
-5. Melihat riwayat pemesanan.
+## 7. Alasan Pembatasan Ruang Lingkup
 
-### B. Fitur Penjual
-1. Mengelola daftar produk.
-2. Menambahkan produk baru.
-3. Mengubah informasi produk.
-4. Menghapus produk.
-5. Melihat pesanan pelanggan.
-6. Memperbarui status pesanan.
+Pembatasan fitur dilakukan agar proses pengembangan lebih terarah dan tim dapat memprioritaskan kebutuhan utama seperti pencatatan transaksi, preorder mahasiswa, pengelolaan stok, serta laporan penjualan.
 
-### C. Fitur Sistem
-1. Menampilkan informasi produk.
-2. Mengelola data pelanggan.
-3. Mengelola data penjual.
-4. Memproses transaksi pemesanan.
-5. Menyimpan riwayat transaksi.
+## 8. Kesimpulan
 
-## 3. Batasan Sistem
-
-1. Sistem difokuskan pada aktivitas pemesanan di lingkungan kantin.
-2. Pemesanan hanya mencakup produk makanan dan minuman.
-3. Pengelolaan produk dilakukan oleh penjual yang memiliki akses.
-4. Status pesanan diperbarui berdasarkan proses pengelolaan pesanan.
-
-## 4. Target Pengembangan
-
-Pengembangan KantinKita bertujuan menghasilkan sistem pemesanan kantin yang mudah digunakan, efisien, dan mampu mendukung aktivitas pelanggan serta penjual.
-
-## 5. Kesimpulan
-
-Ruang lingkup KantinKita mencakup pengelolaan produk, pemesanan, transaksi, dan pemantauan status pesanan untuk meningkatkan efisiensi operasional kantin.
+Ruang lingkup KantinKita difokuskan pada fitur utama operasional kantin. Fitur di luar lingkup dapat dipertimbangkan untuk pengembangan pada versi berikutnya.
